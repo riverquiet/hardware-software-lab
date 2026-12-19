@@ -1,0 +1,5 @@
+# mdBook generated files
+docs/book/
+
+# macOS system files
+.DS_Store
